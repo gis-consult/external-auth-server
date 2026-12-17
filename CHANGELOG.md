@@ -1,3 +1,49 @@
+# 0.13.3
+
+Released 2023-10-25
+
+- support `empty` assertion strategy
+- support encoding headers with `uri` encoding
+- migrate `state` to be stored server-side in more scenarios
+- support assertions/headers based on additional authentication data using
+  decoded values of various tokens `id_token_decoded`, `access_token_decoded` and
+  `refresh_token_decoded`
+
+# 0.13.2
+
+Released 2023-06-27
+
+- fixed boolean detect logic
+
+# 0.13.1
+
+Released 2023-06-16
+
+- allow disabling of the metrices endpoint with env var `EAS_DISABLE_METRICS`
+
+# 0.13.0
+
+Released 2023-01-22
+
+- support additional `oauth` / `oidc` flows
+  - newly available callback endpoint `/oauth/callback-ua-client-code` which
+    retrieves the tokens via the browser instead of `eas` facilitating scenarios
+    where `eas` cannot directly communicate with `op`
+- support `pkce` with `oauth` / `oidc`
+- support `nonce` with `oidc`
+- use server-side storage of `oauth` / `oidc` `state` data
+- support `yaml` parsing in addition to `json` parsing in several locations
+- introduce env var `EAS_ALLOW_PLAIN_SERVER_SIDE_TOKENS` to facilitate
+  server-side `config_tokens` being stored as simple json/yaml
+- support `encoding` value of injected headers (plain (default), or base64)
+- bump deps
+
+# 0.12.5
+
+Released 2023-01-04
+
+- bump deps (#163 CVE-2022-23529)
+
 # 0.12.4
 
 Released 2022-09-01
@@ -11,6 +57,7 @@ Released 2022-09-01
 Released 2022-05-18
 
 - minor fixes and chart updates
+
 # 0.12.2
 
 Released 2022-04-08
